@@ -36,4 +36,4 @@ Model memperoleh akurasi validation sebesar 59,57%.
 5. Jalankan setiap cell secara berurutan.
 
 ## Author
-FishFresh AI - Proyek Klasifikasi Kesegaran Ikan Menggunakan CNN
+201111013 - Muhammad Ismail Ardhafillah
